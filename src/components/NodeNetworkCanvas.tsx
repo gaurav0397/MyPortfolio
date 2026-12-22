@@ -22,7 +22,7 @@ const NODE_LABELS: { label: string; color: 'cyan' | 'violet' }[] = [
   { label: 'LLM', color: 'violet' },
   { label: 'RAG', color: 'violet' },
   { label: 'MCP', color: 'violet' },
-  { label: '.NET 8', color: 'cyan' },
+  { label: '.NET 10', color: 'cyan' },
   { label: 'CQRS', color: 'cyan' },
   { label: 'AZURE', color: 'cyan' },
   { label: 'AWS EKS', color: 'cyan' },

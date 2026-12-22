@@ -61,7 +61,7 @@ export function CommandPalette({
     };
 
     return [
-      { id: 'home', group: 'Navigate', label: 'Hero & Overview', hint: '#home', icon: User, run: () => jump('home') },
+      { id: 'home', group: 'Navigate', label: 'Overview', hint: '#home', icon: User, run: () => jump('home') },
       { id: 'stack', group: 'Navigate', label: 'Tech Stack & AI Capabilities', hint: '#stack', icon: Layers, run: () => jump('stack') },
       { id: 'experience', group: 'Navigate', label: 'Experience Timeline', hint: '#experience', icon: Briefcase, run: () => jump('experience') },
       { id: 'projects', group: 'Navigate', label: 'Featured Case Studies', hint: '#projects', icon: FolderGit2, run: () => jump('projects') },

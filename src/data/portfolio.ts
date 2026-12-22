@@ -152,7 +152,7 @@ export const TECH_CATEGORIES: TechCategory[] = [
     spanClass: 'lg:col-span-5',
     skills: [
       'C#',
-      '.NET 8',
+      '.NET 10',
       '.NET Core',
       'ASP.NET',
       'Entity Framework Core',
@@ -239,7 +239,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       'Cross-functional alignment on technical roadmaps & release quality',
       'Reliability & latency optimization across distributed delivery workflows',
     ],
-    tags: ['.NET 8', 'C#', 'Azure', 'LLMs', 'RAG', 'MCP', 'Angular'],
+    tags: ['.NET 10', 'C#', 'Azure', 'LLMs', 'RAG', 'MCP', 'Angular'],
     accent: 'cyan',
   },
   {
@@ -294,18 +294,18 @@ export const PROJECTS: ProjectItem[] = [
     category: 'AI-Native Microservices',
     accent: 'violet',
     overview:
-      'An enterprise-grade Supply Chain Management ecosystem unifying delivery orchestration, domain-driven .NET 8 microservices, and autonomous AI workflows.',
+      'An enterprise-grade Supply Chain Management ecosystem unifying delivery orchestration, domain-driven .NET 10 microservices, and autonomous AI workflows.',
     challenge:
       'Complex supply chain operations relied on fragmented logistics records and manual status triage, causing slow exception handling and delayed operational decisions.',
     solution: [
-      'Built with C#, .NET 8, Angular, Clean Architecture, CQRS, DDD, and event-driven microservices.',
+      'Built with C#, .NET 10, Angular, Clean Architecture, CQRS, DDD, and event-driven microservices.',
       'Integrated LLMs, RAG, MCP, AI agents, embeddings, and vector databases for intelligent workflow automation.',
       'Exposed structured domain tools over Model Context Protocol (MCP) so AI agents safely retrieve live operational context.',
       'Decoupled read/write paths via CQRS to keep dashboards responsive while background workers process domain events.',
     ],
     architectureFlow: [
       { label: 'Angular UI', sublabel: 'Ops Console', tone: 'cyan' },
-      { label: '.NET 8 APIs', sublabel: 'CQRS / DDD', tone: 'cyan' },
+      { label: '.NET 10 APIs', sublabel: 'CQRS / DDD', tone: 'cyan' },
       { label: 'MCP Layer', sublabel: 'Agent Tools', tone: 'violet' },
       { label: 'RAG + Vector', sublabel: 'Embeddings', tone: 'violet' },
     ],
@@ -314,7 +314,7 @@ export const PROJECTS: ProjectItem[] = [
       'Modular Clean Architecture enabling independent service evolution and rigorous PR standards',
       'Streamlined exception triage through governed AI workflow automation',
     ],
-    tags: ['.NET 8', 'C#', 'Angular', 'CQRS', 'DDD', 'LLMs', 'RAG', 'MCP', 'Vector DB'],
+    tags: ['.NET 10', 'C#', 'Angular', 'CQRS', 'DDD', 'LLMs', 'RAG', 'MCP', 'Vector DB'],
   },
   {
     id: 'training-platform',

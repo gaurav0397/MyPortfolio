@@ -15,10 +15,10 @@ const COMMAND_OUTPUTS: Record<string, { text: string; tone?: 'cyan' | 'violet' |
   whoami: [
     { text: 'Gaurav Jaiswal — Senior Software Engineer', tone: 'white' },
     { text: 'Location: Hyderabad, IN  |  Exp: 5+ Years', tone: 'muted' },
-    { text: 'Focus: .NET 8 · Cloud-Native (Azure/AWS) · GenAI', tone: 'cyan' },
+    { text: 'Focus: .NET 10 · Cloud-Native (Azure/AWS) · GenAI', tone: 'cyan' },
   ],
   stack: [
-    { text: '[BACKEND]  C#, .NET 8, ASP.NET, EF Core, CQRS, DDD', tone: 'cyan' },
+    { text: '[BACKEND]  C#, .NET 10, ASP.NET, EF Core, CQRS, DDD', tone: 'cyan' },
     { text: '[GEN_AI]   LLMs, RAG, MCP, AI Agents, Vector DBs', tone: 'violet' },
     { text: '[CLOUD]    Azure (ADF/APIM/Functions) · AWS (Lambda/EKS)', tone: 'cyan' },
     { text: '[DATA]     PostgreSQL, SQL Server, Oracle, PL/SQL', tone: 'muted' },
