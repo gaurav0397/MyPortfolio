@@ -10,6 +10,7 @@ interface MagneticButtonProps {
   type?: 'button' | 'submit';
   strength?: number;
   ariaLabel?: string;
+  wrapperClassName?: string;
 }
 
 export function MagneticButton({
@@ -21,6 +22,7 @@ export function MagneticButton({
   type = 'button',
   strength = 0.22,
   ariaLabel,
+  wrapperClassName = 'inline-block',
 }: MagneticButtonProps) {
   const ref = useRef<HTMLDivElement>(null);
   const rawX = useMotionValue(0);
@@ -49,7 +51,7 @@ export function MagneticButton({
       style={{ x, y }}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="inline-block"
+      className={wrapperClassName}
     >
       {href ? (
         <a
